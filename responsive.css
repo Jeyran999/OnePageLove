@@ -1,0 +1,17 @@
+@media screen and (max-width: 800px) {
+  .cards-section {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    max-width:100%;
+  }
+  .header-left a {
+    font-size: 10px;
+  }
+  .cards-section {
+  display: grid;
+  gap: 10px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+
+}
